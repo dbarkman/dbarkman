@@ -18,6 +18,7 @@ Everything else happens at [Red Mesa Studios](https://redmesastudios.com), my in
 - **[SleeperFFL](https://github.com/dbarkman/SleeperFFL)** is a draft assistant and waiver-wire watcher for Sleeper fantasy football leagues. It ranks players by value over replacement using the league's own scoring, and pushes waiver alerts to my phone.
 - **[Clams](https://github.com/dbarkman/Clams)** is the code behind [cla.ms](https://cla.ms), a small, friendly URL shortener. It has a site, a JSON API, click stats that never store IP addresses, and a browser extension for Chrome and Safari.
 - **[WatchTower](https://github.com/dbarkman/WatchTower)** is lightweight health monitoring for a small fleet of Linux servers. It has health endpoints an external monitor can poll, a daily report of local checks sent to Discord, and a remote monitor, all built on cron and flat files.
+- **[AudiPy](https://github.com/dbarkman/AudiPy)** is a command-line tool that reads your Audible library and suggests what to get next: missing books in your series, more from your authors and books read by narrators you trust. It runs entirely on your machine.
 - **ScrollForge** is a text RPG run entirely by an AI game master. The GM narrates, voices every character and decides consequences from a world bible. Players can bring their own API key or pick from six AI providers.
 
 ## Apps
