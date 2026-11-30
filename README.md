@@ -46,7 +46,7 @@ Everything else happens at [Red Mesa Studios](https://redmesastudios.com), my in
 
 I teach the same process I use: set the goal and how you'll know it worked, let the agent ask questions until it gets it, build in small phases and test every one. I also run AI training for engineering teams, and you can [join the waitlist](https://redmesastudios.com/training). I work one-on-one with small businesses too, where the training ends with a working tool.
 
-Before this I spent years leading teams. Turns out leading agents is a lot like leading people: get close to the people with the problem, figure out what they actually need, build it and own it in production.
+Before this I spent years leading teams. Turns out leading agents is a lot like leading people: get close to the people with the problem, figure out what they actually need, build it and own it in production. That's forward deployed engineering, and it's the work I like most.
 
 If you're building that kind of team, I'm always up to compare notes. You can find me through [redmesastudios.com](https://redmesastudios.com).
 
