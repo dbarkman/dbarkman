@@ -33,7 +33,8 @@ Everything else happens at [Red Mesa Studios](https://redmesastudios.com), my in
 
 - **[KiteTails](https://kitetails.app)**, a cozy 3D kite puzzle game, is coming soon.
 - **[Just Drink](https://github.com/dbarkman/JustDrink)** is a simple water tracker for iPhone and iPad, built with SwiftUI, SwiftData and CloudKit. Tilt the phone and the water sloshes. It's on the [App Store](https://apps.apple.com/app/id6754185283).
-- **[BareWeather](https://apps.apple.com/app/id6748971431)** and **[Every Earthquake](https://apps.apple.com/app/id1518750802)** are on the App Store. The [original Every Earthquake iOS source](https://github.com/dbarkman/everyearthquake-ios) is here too.
+- **[BareWeather](https://apps.apple.com/app/id6748971431)** is a simple weather app with no ads, now in 13 languages. It's on the App Store.
+- **[Every Earthquake](https://apps.apple.com/app/id1518750802)** is on the App Store. The [original iOS source](https://github.com/dbarkman/everyearthquake-ios) is here too.
 - **[SimpleTV](https://github.com/dbarkman/SimpleTV)** is a calm Android TV home screen I built for my family, with no ads or autoplay. It has search across every service, a YouTube feed, weather, news and market cards, and a family photo screensaver. I run it on an [Onn 4K streaming stick from Walmart](https://cla.ms/2zylQv), but it should run fine on any Android TV stick. Just ask your favorite AI agent to help you set it up.
 - **[Imposter](https://github.com/dbarkman/Imposter)** is a party word game for Android TV. Everyone joins from their phone's browser, with nothing to install.
 - **[Trivia Night](https://github.com/dbarkman/TriviaNight)** is a family trivia game for Android TV. Play solo with the remote, or together: the TV shows a QR code and everyone answers on their own phone, with nothing to install. It has five levels, from grade school to expert, and dozens of categories.
