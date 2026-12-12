@@ -23,6 +23,7 @@ Everything else happens at [Red Mesa Studios](https://redmesastudios.com), my in
 ## More tools
 
 - **[ClaudeMeter](https://github.com/dbarkman/ClaudeMeter)** is a macOS menu bar meter for Claude plan usage, so I can pace a long day without opening the usage screen.
+- **[watch4me](https://github.com/dbarkman/watch4me)** lets an AI agent read a video instead of watching it. It returns a digest, the on-screen text and the full transcript, and it never downloads the video. It runs as an MCP server or as a command.
 - **[Clams](https://github.com/dbarkman/Clams)** is the code behind [cla.ms](https://cla.ms), a small, friendly URL shortener. It has a site, a JSON API, click stats that never store IP addresses, and a browser extension for Chrome and Safari.
 - **[WatchTower](https://github.com/dbarkman/WatchTower)** is lightweight health monitoring for a small fleet of Linux servers. It has health endpoints an external monitor can poll, a daily report of local checks sent to Discord, and a remote monitor, all built on cron and flat files.
 - **[SleeperFFL](https://github.com/dbarkman/SleeperFFL)** is a draft assistant and waiver-wire watcher for Sleeper fantasy football leagues. It ranks players by value over replacement using the league's own scoring, and pushes waiver alerts to my phone.
@@ -42,6 +43,7 @@ Everything else happens at [Red Mesa Studios](https://redmesastudios.com), my in
 - **[Far Markets](https://github.com/dbarkman/FarMarkets)** is a trading game for phones that you can [play in the browser](https://trader.redmesastudios.com). Travel between markets across three eras: the Age of Sail, the Silk Road and space.
 - **[Callout](https://github.com/dbarkman/Callout)** is a one-minute workout interval timer for iPhone. An encouraging coach calls out the time left over your music, so you never have to look at the screen.
 - **[SimpleCalc](https://github.com/dbarkman/SimpleCalc)** is a small Mac calculator with glass buttons that works entirely from the keyboard.
+- **[ScanCart](https://github.com/dbarkman/ScanCart)** is an iPhone app that keeps a running total on a shopping trip. Scan a barcode, type the shelf price and see the total with sales tax.
 
 ## How I work
 
